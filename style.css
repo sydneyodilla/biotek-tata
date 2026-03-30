@@ -1,0 +1,229 @@
+header img{
+    height: 100%;
+}
+h2 {
+    font-family: 'BBH Bartle';
+    text-shadow: 1px 1px 2px black;
+}
+h4 {
+    font-family: 'Spectral', serif;
+    text-shadow: 1px 1px 2px rgb(0, 0, 0);
+    font-size: 20px;
+}
+
+nav {margin-top: 30px;
+}
+nav a{
+    text-decoration: none;
+    color: rgb(83, 69, 54);
+    font-size:25px;
+    padding: 10px;
+    font-family: 'aladin';
+    transform: 1s;
+    justify-content: right;
+    
+}
+header{
+    display:flex;
+    text-align: center;
+    background-color: rgba(255, 250, 224, 0.966);
+    color: rgb(0, 0, 0);
+    font-size: large;
+    width: 100%;
+    position: fixed;
+    height: 90px;
+    justify-content: space-between;
+}
+nav a:hover{
+    color: rgb(179, 142, 64);
+    transition: 0.7s;
+    border-radius: 20px 20px 20px 20px;
+    padding: 7px 20px;
+    background-color: rgb(252, 255, 203);
+    
+}
+body{
+    margin:0;
+    background-color: rgb(249, 224, 162);
+}
+html{
+    scroll-behavior: smooth;
+}
+.home{
+    height: 800px;
+    background-image: url(p09j0bx8.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-top: 50px;
+    font-size:large;
+    background-attachment: fixed;
+    
+}
+.deskhome{
+    width:40%;
+    margin-left: 100px;
+    margin-top: 60px;
+    font-family: 'candal';
+    color:rgb(252, 243, 233);
+    text-shadow: 1px 1px 2px black;
+}
+.deskhome a{
+    text-decoration: none;
+    color :antiquewhite;
+    background-color:rgb(75, 118, 199);
+    padding : 10px 25px;
+    border-radius: 30px;
+    transition: 0.3s;
+    font-family: 'alice';
+}
+.deskhome a:hover{
+    font-family:'alice';
+    color:rgb(20, 34, 116);
+}
+.paragraf {
+    font-family: 'Beth Ellen';
+    color: rgb(220, 239, 255)
+}
+section.project{
+    height: 800px;
+    text-align: center;
+
+}
+.logo{
+    width: 500px;
+    text-align: center;
+    margin: 80px 0;
+    margin-left:auto;
+    margin-right:auto;
+    display: flex;
+    box-shadow: 0 0 15px;
+}
+.logo:hover{
+    transform: scale(1.2);
+    transition: 0.3s;
+}
+.containerabout{
+    width:70%;
+    margin:auto;
+    text-align: justify;
+    font-family: 'aladin';
+    font-size: 20px;
+    padding: 67px 0;
+
+}
+.about{
+    padding-top: 20px;
+}
+    img{
+        height: 300px;
+        text-align: center;
+    }
+        
+    
+    section.howto { height: 640px; 
+        padding-top: 40px; 
+        background-attachment: fixed; 
+        background-repeat: no-repeat; 
+        background-size: cover;
+    }
+    .howto img{height: 400px;
+    }
+    
+    .deskHowto {display: flex; 
+    width: 70%; 
+    margin: auto;
+    background-image: url(Citrus\ orchard\ in\ the\ sunlight.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-top: 100px;
+    font-size:large;
+    background-attachment: fixed;
+    border-radius: 20px;
+    
+}
+.penjelasan{
+    font-family: 'alatsi';
+     background-color:rgb(240, 178, 71);
+    border-radius: 20px;
+    text-align: left;
+    padding: 10px 50px;
+    width: 50%;
+    margin:20px;
+    margin-left: 5%;
+   padding-top: 40px;
+}
+   
+
+
+
+.dokumentasi {margin: 5%;
+    margin-top: 2%;
+    text-align: right;
+    width:300px;
+}
+.dokumentasi:hover{
+    transform: scale(1.2);
+    transition: 0.3s;
+}
+section.profile{
+    width: 90%;
+    display: flex;
+    margin:auto;
+    justify-content: center;
+    font-family: 'Figtree';
+    
+}
+.cardProfile {background-color: rgb(241, 180, 76);
+    padding: 20px; 
+    width: 250px; 
+    margin: auto;
+    text-align: center;
+    margin-top: 50px;
+    height: 90%;
+    border-radius: 10px;
+   
+}
+.imgProfile img{
+width: 250px ;
+height:70%;
+
+
+}
+.medsos{left: 0;
+     bottom: 0; 
+     width: 100%;
+    text-align: center;
+    height: 40px; 
+    padding-top: 5px;
+    color: black;
+}
+.medsos a{
+text-decoration: none;
+padding: 10px 10px; 
+font-size: 24px;
+}
+.fa-pinterest{
+    color:rgb(147, 13, 13);
+
+}
+.fa-pinterest:hover{
+    transform: translateY(4px);
+}
+.fa-spotify{
+    color: rgb(12, 92, 28);
+}
+.fa-spotify:hover{
+    transform: translateY(4px);
+}
+.fa-instagram {
+    color: #e1306c
+}
+.fa-instagram:hover{
+    transform: translateY(4px);
+}
+.fa-snapchat {
+    color: #ffd900
+}
+.fa-snapchat:hover{
+    transform: translateY(4px);
+}
